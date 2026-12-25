@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精工厂jgc250con_精密加工设备解决方案_工业级精度控制</title>
+<meta name="description" content="精工厂jgc250con是面向高精密加工场景的工业设备方案，提供稳定精度控制、模块化扩展与全流程技术支持，助力制造企业提升良率与效率。">
+<meta name="keywords" content="精工厂jgc250con,精工厂,精密加工设备,工业精度控制,模块化加工方案">
+<meta name="author" content="精工厂jgc250con">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="精工厂jgc250con_精密加工设备解决方案_工业级精度控制">
+<meta property="og:description" content="精工厂jgc250con面向高精密加工场景，稳定精度控制、模块化扩展、全流程技术支持。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.example.com/jgc250con">
+<style>
+:root{
+  --brand:#0f5c8c;
+  --brand-2:#1b8ab5;
+  --brand-3:#7fc6e0;
+  --accent:#e8792b;
+  --ink:#12222e;
+  --ink-2:#3c5262;
+  --ink-3:#71838f;
+  --line:#d8e3ea;
+  --bg:#f2f7fa;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(15,92,140,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em;}
+h1{font-size:clamp(1.6rem,4.2vw,2.5rem);}
+h2{font-size:clamp(1.3rem,3vw,1.85rem);}
+h3{font-size:clamp(1.05rem,2.2vw,1.22rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:.5rem;top:.5rem;}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.08rem;color:var(--ink);letter-spacing:.02em;}
+.logo-mark{
+  width:34px;height:34px;flex:0 0 34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:10px;
+  background:#fff;color:var(--ink);font-size:1.15rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.2rem;align-items:center;}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s ease,color .2s ease;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e7f2f8;color:var(--brand);}
+.main-nav a.active{color:var(--brand);background:#e7f2f8;}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(120% 120% at 88% 8%,rgba(127,198,224,.42),transparent 55%),
+    linear-gradient(150deg,#0b4a72 0%,#0f5c8c 46%,#1b8ab5 100%);
+  color:#eaf6fb;
+  padding:clamp(2.6rem,6vw,4.6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;height:70%;
+  background:radial-gradient(closest-side,rgba(232,121,43,.20),transparent);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero h1{color:#fff;}
+.hero p.lead{font-size:1.03rem;color:#cfe6f1;max-width:34em;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;color:#9fd8ee;margin-bottom:1rem;
+}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--accent);border-radius:2px;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-block;padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(232,121,43,.34);}
+.btn-primary:hover,.btn-primary:focus-visible{background:#d36a1e;color:#fff;transform:translateY(-2px);}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff;}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2.2rem;max-width:30rem;}
+.hero-stats dl{margin:0;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.7rem .8rem;}
+.hero-stats dt{font-size:.74rem;color:#a9d7e9;letter-spacing:.06em;}
+.hero-stats dd{margin:0;font-size:1.18rem;font-weight:800;color:#fff;}
+.hero-figure{border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.28);box-shadow:0 24px 50px rgba(4,35,55,.42);}
+/* sections */
+.section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:46rem;margin-bottom:1.9rem;}
+.section-head .tag{font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--brand-2);text-transform:uppercase;}
+.section-head p{color:var(--ink-2);}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 38px rgba(15,92,140,.16);border-color:var(--brand-3);}
+.card h3{color:var(--ink);}
+.card p{color:var(--ink-2);font-size:.94rem;}
+.card .meta{margin-top:auto;display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--ink-3);padding-top:.9rem;border-top:1px dashed var(--line);}
+.pill{display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand);background:#e7f2f8;border-radius:999px;padding:.18rem .68rem;}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(15,92,140,.28);}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  width:min(15rem,52vw);padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;font-size:.9rem;color:var(--ink);
+  background:#fff;font-family:inherit;
+}
+.search-box input:focus{outline:2px solid var(--brand-3);outline-offset:1px;}
+.filter-status{font-size:.84rem;color:var(--ink-3);margin-bottom:1rem;}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.feature-list li{
+  display:flex;gap:.75rem;padding:.6rem 0;border-bottom:1px solid var(--line);color:var(--ink-2);font-size:.96rem;
+}
+.feature-list li:last-child{border-bottom:0;}
+.feature-list strong{color:var(--ink);}
+.dot{flex:0 0 22px;height:22px;border-radius:50%;background:#e7f2f8;color:var(--brand);display:grid;place-items:center;font-size:.72rem;font-weight:800;margin-top:.28rem;}
+/* faq */
+.faq-list{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;font-family:inherit;
+}
+.faq-q:hover{background:#f4f9fc;}
+.faq-q:focus-visible{outline:2px solid var(--brand-3);outline-offset:-2px;}
+.faq-q .icon{
+  flex:0 0 24px;height:24px;border-radius:50%;background:#e7f2f8;color:var(--brand);display:grid;place-items:center;
+  font-size:1rem;line-height:1;transition:transform .22s ease,background .22s ease;
+}
+.faq-item.open .icon{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.1rem 1.05rem;margin:0;color:var(--ink-2);font-size:.94rem;}
+/* actions */
+.actions-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.5rem 1.05rem;font-size:.9rem;font-weight:600;cursor:pointer;transition:all .18s ease;font-family:inherit;
+}
+.act:hover{border-color:var(--brand-3);color:var(--brand);transform:translateY(-2px);}
+.act.liked{background:#fdeee2;border-color:#f0b183;color:#c25f12;}
+.act.saved{background:#e7f2f8;border-color:var(--brand-3);color:var(--brand);}
+/* footer */
+.site-footer{background:#0b2c41;color:#b9d3e1;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;}
+.site-footer a{color:#b9d3e1;}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff;}
+.site-footer li{padding:.22rem 0;font-size:.9rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;color:#8fb0c4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;z-index:80;
+  transition:opacity .25s ease,transform .25s ease;box-shadow:0 12px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;background:rgba(8,32,47,.55);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal.show{display:grid;}
+.modal-panel{
+  background:#fff;border-radius:16px;padding:1.6rem;width:min(30rem,92vw);box-shadow:0 26px 60px rgba(0,0,0,.3);
+}
+.modal-panel h3{margin-bottom:.6rem;}
+.modal-panel p{color:var(--ink-2);font-size:.94rem;}
+.modal-close{margin-top:1rem;background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.6rem 1.4rem;font-weight:700;cursor:pointer;font-family:inherit;}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(15,92,140,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .card-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:grid;place-items:center;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:0 12px 24px rgba(15,92,140,.12);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.15rem;}
+  .main-nav a{padding:.7rem .8rem;}
+  .header-inner{position:relative;}
+  .card-grid{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="精工厂jgc250con 首页">
+      <span class="logo-mark" aria-hidden="true">JG</span>
+      <span>精工厂jgc250con</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#advantage">方案优势</a></li>
+        <li><a href="#products">产品能力</a></li>
+        <li><a href="#scenes">应用场景</a></li>
+        <li><a href="#process">服务流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">高精密加工 · 稳定可控</span>
+        <h1>精工厂jgc250con：让每一道加工都稳定在精度之内</h1>
+        <p class="lead">精工厂jgc250con面向高精密加工场景，以稳定的结构刚性、可追溯的精度控制和模块化扩展能力，帮助制造企业减少试切损耗、压缩调试周期，在批量生产中保持一致的产品质量。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#products">查看产品能力</a>
+          <a class="btn btn-ghost" href="#contact">预约方案咨询</a>
+        </div>
+        <div class="hero-stats">
+          <dl>
+            <dt>重复定位精度</dt>
+            <dd>±0.003mm</dd>
+          </dl>
+          <dl>
+            <dt>连续值班时长</dt>
+            <dd>72h</dd>
+          </dl>
+          <dl>
+            <dt>模块扩展位</dt>
+            <dd>6组</dd>
+          </dl>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=900&q=70" alt="精工厂jgc250con精密加工设备在车间内稳定运行" width="900" height="640" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="advantage">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">核心价值</span>
+        <h2>为什么制造现场选择精工厂jgc250con</h2>
+        <p>精工厂jgc250con的设计逻辑并不追求参数堆叠，而是围绕“开机即可加工、换型不必重调、长班次不漂移”三个现场痛点展开。从床身到控制策略，每一处细节都服务于可重复的加工结果。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <span class="pill">结构刚性</span>
+          <h3>整体式床身与对称布局</h3>
+          <p>精工厂jgc250con采用整体铸件床身并配合对称受力布局，将切削过程中的振动集中在可预测区间内，长时间连续运行后仍能保持刀具与工件之间的相对稳定。</p>
+          <div class="meta"><span>机型定位</span><span>中小批量高精加工</span></div>
+        </article>
+        <article class="card">
+          <span class="pill">精度控制</span>
+          <h3>多重闭环与热补偿策略</h3>
+          <p>设备内置多路位置反馈与温度监测，结合精工厂jgc250con独有的热补偿曲线，在环境温度波动时主动修正零点漂移，让首件与末件始终保持在同一精度带内。</p>
+          <div class="meta"><span>控制方式</span><span>实时反馈闭环</span></div>
+        </article>
+        <article class="card">
+          <span class="pill">模块扩展</span>
+          <h3>六组标准扩展接口</h3>
+          <p>通过标准化接口，精工厂jgc250con可外接自动上料、在线检测、刀具寿命管理等模块，企业可按照产线节奏分阶段投入，避免一次性改造带来的停线风险。</p>
+          <div class="meta"><span>扩展能力</span><span>按需分步升级</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="products">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">产品能力</span>
+        <h2>精工厂jgc250con的产品与配置体系</h2>
+        <p>根据加工材质、批量规模与精度要求，精工厂jgc250con提供多档配置组合。以下配置可按实际工况进行筛选，快速定位适合自身产线的方案方向。</p>
+      </div>
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="precision" aria-pressed="false">高精度型</button>
+        <button class="chip" data-filter="batch" aria-pressed="false">批量效率型</button>
+        <button class="chip" data-filter="auto" aria-pressed="false">自动化集成</button>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索配置</label>
+          <input id="searchInput" type="search" placeholder="搜索配置关键词…" autocomplete="off">
+        </div>
+      </div>
+      <p class="filter-status" id="filterStatus" aria-live="polite">当前显示全部 6 项配置。</p>
+      <div class="card-grid" id="productGrid">
+        <article class="card" data-cat="precision" data-key="高精度 主轴 热补偿 微小件">
+          <span class="pill">高精度型</span>
+          <h3>JGC250-C 精加工配置</h3>
+          <p>面向微小件与镜面加工，配置高刚性主轴与全闭环反馈，配合热补偿策略，适合对表面质量要求严格的批量工序。</p>
+          <div class="meta"><span>推荐</span><span>图纸精度≤0.01mm</span></div>
+        </article>
+        <article class="card" data-cat="precision" data-key="五轴 曲面 模具 高精度">
+          <span class="pill">高精度型</span>
+          <h3>JGC250-D 复杂曲面配置</h3>
+          <p>增加多轴联动与曲面插补优化，适用于模具型腔、异形轮廓的一次装夹成型，减少多次找正带来的累积误差。</p>
+          <div class="meta"><span>推荐</span><span>曲面与异形件</span></div>
+        </article>
+        <article class="card" data-cat="batch" data-key="批量 自动换刀 效率 节拍">
+          <span class="pill">批量效率型</span>
+          <h3>JGC250-P 节拍优化配置</h3>
+          <p>针对大批量重复件，优化自动换刀与快速定位逻辑，单件节拍更稳定，适合日产量波动较大的订单型生产。</p>
+          <div class="meta"><span>推荐</span><span>重复件批量加工</span></div>
+        </article>
+        <article class="card" data-cat="batch" data-key="重切 钛合金 刚性 批量">
+          <span class="pill">批量效率型</span>
+          <h3>JGC250-H 重切配置</h3>
+          <p>强化床身与进给系统，面向钛合金、不锈钢等难加工材料的连续重切，在保证刚性的同时兼顾刀具寿命管理。</p>
+          <div class="meta"><span>推荐</span><span>难加工材料</span></div>
+        </article>
+        <article class="card" data-cat="auto" data-key="自动化 上料 在线检测 集成">
+          <span class="pill">自动化集成</span>
+          <h3>JGC250-A 线上集成配置</h3>
+          <p>打通自动上料与在线检测接口，实现从毛坯到成品的数据贯通，减少人工干预，适合向无人化车间过渡的产线。</p>
+          <div class="meta"><span>推荐</span><span>无人化产线过渡</span></div>
+        </article>
+        <article class="card" data-cat="auto" data-key="数据采集 追溯 MES 联动">
+          <span class="pill">自动化集成</span>
+          <h3>JGC250-M 数据追溯配置</h3>
+          <p>提供加工参数、刀具状态与质检结果的采集能力，可与车间管理系统联动，为质量追溯与良率分析提供完整数据链。</p>
+          <div class="meta"><span>推荐</span><span>质量数据可追溯</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="scenes">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=900&q=70" alt="精工厂jgc250con配置车间应用于精密零件加工产线" width="900" height="640" loading="lazy">
+      </figure>
+      <div>
+        <div class="section-head" style="margin-bottom:1rem;">
+          <span class="tag">应用场景</span>
+          <h2>精工厂jgc250con在哪里发挥价值</h2>
+        </div>
+        <p>不同行业的加工难点差别很大，精工厂jgc250con的模块化思路正是为了适配这些差异。从精密结构件到模具型面，从单机加工到产线协同，都可以在同一平台上完成配置。</p>
+        <ul class="feature-list">
+          <li><span class="dot" aria-hidden="true">1</span><span><strong>精密结构件</strong>：对孔距与平面度要求严格的批量件，通过闭环反馈保持尺寸稳定，减少返工。</span></li>
+          <li><span class="dot" aria-hidden="true">2</span><span><strong>模具与型面</strong>：一次装夹完成多面加工，避免反复找正造成的累积偏差。</span></li>
+          <li><span class="dot" aria-hidden="true">3</span><span><strong>汽车零部件</strong>：节拍与一致性并重，适合长期稳定供货的零部件生产节奏。</span></li>
+          <li><span class="dot" aria-hidden="true">4</span><span><strong>电子精密件</strong>：微小特征加工中保持较好的表面质量，降低后续处理成本。</span></li>
+        </ul>
+        <div class="actions-row">
+          <button class="act" id="likeBtn" type="button" aria-pressed="false">👍 点赞 <span id="likeCount">128</span></button>
+          <button class="act" id="saveBtn" type="button" aria-pressed="false">★ 收藏方案</button>
+          <button class="act" id="copyBtn" type="button">🔗 复制链接</button>
+          <button class="act" id="shareBtn" type="button">↗ 分享给同事</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">服务流程</span>
+        <h2>从需求沟通到稳定交付的四个阶段</h2>
+        <p>精工厂jgc250con强调“先看清工况，再谈配置”。每一个项目都从现场调研开始，确保最终交付的是可用、好用的加工方案，而不是一份参数表。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <span class="pill">阶段一</span>
+          <h3>工况调研与选型</h3>
+          <p>了解材质、精度、批量与现有产线条件，输出适配配置建议与验收指标，避免配置过度或不足。</p>
+          <div class="meta"><span>产出</span><span>选型建议书</span></div>
+        </article>
+        <article class="card">
+          <span class="pill">阶段二</span>
+          <h3>试切验证与参数定型</h3>
+          <p>在样件加工中验证节拍与精度，固化切削参数与补偿策略，让正式生产前就明确结果边界。</p>
+          <div class="meta"><span>产出</span><span>试切报告</span></div>
+        </article>
+        <article class="card">
+          <span class="pill">阶段三</span>
+          <h3>装机调试与人员培训</h3>
+          <p>完成设备安装与联动调试，并对操作与维护人员开展分层培训，确保产线独立运行能力。</p>
+          <div class="meta"><span>产出</span><span>培训与验收记录</span></div>
+        </article>
+        <article class="card">
+          <span class="pill">阶段四</span>
+          <h3>长期跟踪与优化升级</h3>
+          <p>基于运行数据持续优化参数，按需扩展模块，让精工厂jgc250con随产线成长而不被淘汰。</p>
+          <div class="meta"><span>产出</span><span>运行优化建议</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2>关于精工厂jgc250con的常见疑问</h2>
+        <p>以下问题来自实际沟通中的高频提问，涉及选型、精度维护与扩展能力。点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">精工厂jgc250con适合什么样的加工批量？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>该方案主要面向中小批量到大批量的重复性加工。单件打样同样可以完成，但更能体现价值的是连续多件加工中保持一致的精度与节拍，减少反复调整带来的时间损耗。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">精度会随长时间运行下降吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>精工厂jgc250con通过结构刚性与热补偿策略抑制温升引起的漂移。按照日常点检与定期保养规范执行，可以在长班次运行中把精度波动控制在预设范围内。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">现有产线能否直接接入？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。设备提供标准化接口，支持与自动上料、在线检测及车间管理系统对接。实际接入前会进行现场评估，确认空间、供电与数据协议等条件。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">后续扩展是否需要整机更换？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。预留的六组扩展位允许按需加装功能模块，企业可以分阶段投入，避免一次性大改造。扩展时通常只需停机窗口配合，不影响其他工序正常排产。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">操作人员学习成本高吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>界面按常用工序组织，配合试切阶段的分层培训，普通操作人员经过短期训练即可完成日常装夹、运行监控与基础点检，复杂参数调整由技术人员统一管理。</p></div>
+        </div>
+      </div>
+      <div class="actions-row">
+        <button class="act" id="askBtn" type="button">✉ 获取配置建议</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap split">
+      <div>
+        <div class="section-head" style="margin-bottom:1rem;">
+          <span class="tag">联系与咨询</span>
+          <h2>把加工难点告诉我们，获取精工厂jgc250con配置建议</h2>
+        </div>
+        <p>无论您正在评估新设备，还是希望优化现有工序的稳定性，都可以先描述工件特征与当前问题。我们会结合精工厂jgc250con的能力边界，给出可执行的配置方向与验证思路。</p>
+        <ul class="feature-list">
+          <li><span class="dot" aria-hidden="true">✓</span><span><strong>需求沟通</strong>：材质、尺寸、精度与批量条件。</span></li>
+          <li><span class="dot" aria-hidden="true">✓</span><span><strong>方案建议</strong>：配置组合与关键指标说明。</span></li>
+          <li><span class="dot" aria-hidden="true">✓</span><span><strong>试切安排</strong>：用实际样件验证结果。</span></li>
+          <li><span class="dot" aria-hidden="true">✓</span><span><strong>交付支持</strong>：安装、培训与长期跟踪。</span></li>
+        </ul>
+        <div class="actions-row">
+          <a class="btn btn-primary" href="mailto:service@jgc250con.example">发送需求邮件</a>
+          <a class="btn btn-ghost" href="#products" style="border-color:var(--brand-3);color:var(--brand);">回看产品配置</a>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=900&q=70" alt="精工厂jgc250con技术人员与客户沟通精密加工方案" width="900" height="640" loading="lazy">
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>精工厂jgc250con</h3>
+      <p style="font-size:.9rem;color:#a9c6d7;">专注于高精密加工场景的设备与方案能力，围绕精度稳定、模块扩展与全流程支持，服务制造现场的长期生产需求。</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul>
+        <li><a href="#advantage">方案优势</a></li>
+        <li><a href="#products">产品能力</a></li>
+        <li><a href="#scenes">应用场景</a></li>
+        <li><a href="#process">服务流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>快捷信息</h3>
+      <ul>
+        <li>服务时间：周一至周六 9:00–18:00</li>
+        <li>咨询邮箱：service@jgc250con.example</li>
+        <li>内容更新：2026 年 12 月</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 精工厂jgc250con · 保留所有权利</span>
+    <span>精工厂jgc250con 精密加工设备方案</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <h3 id="modalTitle">获取精工厂jgc250con配置建议</h3>
+    <p>请准备工件的材质、关键尺寸、精度要求与预计批量，发送至 service@jgc250con.example，我们会在一个工作日内反馈配置方向与试切建议。</p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"精工厂jgc250con",
+  "url":"https://www.example.com/jgc250con",
+  "description":"精工厂jgc250con面向高精密加工场景，提供稳定精度控制、模块化扩展与全流程技术支持。",
+  "knowsAbout":["精密加工设备","工业精度控制","模块化加工方案"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"技术咨询",
+    "email":"service@jgc250con.example",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"精工厂jgc250con",
+  "url":"https://www.example.com/jgc250con",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/jgc250con?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var statusEl = document.getElementById('filterStatus');
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.textContent + ' ' + (card.dataset.key||'')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var label = currentCat === 'all' ? '全部' : chips.filter(function(c){return c.dataset.filter===currentCat;})[0].textContent;
+    statusEl.textContent = kw
+      ? '筛选“' + label + '”且匹配“' + kw + '”，显示 ' + visible + ' 项配置。'
+      : '当前显示' + label + ' ' + visible + ' 项配置。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var active = likeBtn.getAttribute('aria-pressed') === 'true';
+    var n = parseInt(likeCount.textContent, 10);
+    if(active){
+      likeBtn.setAttribute('aria-pressed','false');
+      likeBtn.classList.remove('liked');
+      likeCount.textContent = n - 1;
+    } else {
+      likeBtn.setAttribute('aria-pressed','true');
+      likeBtn.classList.add('liked');
+      likeCount.textContent = n + 1;
+      showToast('感谢认可，已为你点赞');
+    }
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var active = saveBtn.getAttribute('aria-pressed') === 'true';
+    if(active){
+      saveBtn.setAttribute('aria-pressed','false');
+      saveBtn.classList.remove('saved');
+      saveBtn.textContent = '★ 收藏方案';
+      showToast('已取消收藏');
+    } else {
+      saveBtn.setAttribute('aria-pressed','true');
+      saveBtn.classList.add('saved');
+      saveBtn.textContent = '✓ 已收藏';
+      showToast('方案已收藏');
+    }
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: location.href}).catch(function(){});
+    } else {
+      showToast('可复制链接后分享给同事');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var panel = btn.nextElementSibling;
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      panel.style.maxHeight = isOpen ? (panel.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var askBtn = document.getElementById('askBtn');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){ modal.classList.add('show'); modalClose.focus(); }
+  function closeModal(){ modal.classList.remove('show'); }
+  askBtn.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  function highlight(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s.id; });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href').slice(1);
+      a.classList.toggle('active', href === current);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
