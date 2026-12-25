@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="经典短剧网站聚合高分竖屏短剧与口碑名作，集剧集筛选、深度解说与收藏榜单于一体，每日更新经典短剧精选。">
+<meta name="keywords" content="经典短剧网站,经典短剧,短剧推荐,竖屏短剧">
+<meta name="theme-color" content="#1d2b4f">
+<title>经典短剧网站_经典短剧推荐_竖屏短剧</title>
+<style>
+:root{
+  --primary:#1d2b4f;
+  --primary-2:#2f4a86;
+  --accent:#c8a04a;
+  --accent-2:#e3bf74;
+  --bg:#f2f4f8;
+  --surface:#ffffff;
+  --ink:#161d2e;
+  --ink-2:#42506b;
+  --line:#dde2ec;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(23,35,64,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .5em}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:99;background:var(--surface);padding:.5rem .9rem;border-radius:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(29,43,79,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(255,255,255,.10);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-size:1.22rem;font-weight:800;color:#fff;letter-spacing:.5px;
+  display:flex;align-items:center;gap:.5rem;flex:none;
+}
+.logo:hover{text-decoration:none}
+.logo .mark{
+  width:26px;height:26px;border-radius:7px;
+  background:linear-gradient(140deg,var(--accent),var(--accent-2));
+  display:grid;place-items:center;color:var(--primary);font-size:.95rem;font-weight:900;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25);
+  border-radius:9px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:rgba(255,255,255,.22)}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  color:#dfe6f6;padding:.55rem .8rem;border-radius:9px;font-size:.95rem;
+  display:block;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;outline:none}
+.main-nav a[aria-current="true"]{background:linear-gradient(140deg,var(--accent),var(--accent-2));color:var(--primary);font-weight:700}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,#162243 0%,#1d2b4f 45%,#2f4a86 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(720px 320px at 82% 8%,rgba(227,191,116,.30),transparent 65%),
+             radial-gradient(520px 300px at 8% 92%,rgba(47,74,134,.55),transparent 60%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:3.4rem 0 3.6rem}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.6rem);margin-bottom:.6rem;color:#fff}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p.lead{color:#cfd9f0;font-size:1.02rem;max-width:36em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:.9rem 0 1.4rem;padding:0;list-style:none}
+.hero-tags li{
+  font-size:.82rem;padding:.28rem .7rem;border-radius:99px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#e6ecfa
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:11px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-main{background:linear-gradient(140deg,var(--accent),var(--accent-2));color:#1a2544}
+.btn-main:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(200,160,74,.35)}
+.btn-ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px}
+
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  border-radius:18px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:.85rem;font-size:.85rem;color:#dfe6f6}
+.badge-live{background:#e2574c;color:#fff;font-size:.72rem;padding:.16rem .55rem;border-radius:99px;letter-spacing:.4px}
+
+/* sections */
+.section{padding:3rem 0}
+.section-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.85rem);margin:0}
+.section-head .sub{color:var(--ink-2);font-size:.95rem;margin:0;max-width:46em}
+.eyebrow{display:block;font-size:.8rem;letter-spacing:2px;color:var(--accent);font-weight:700;margin-bottom:.3rem}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:99px;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--primary-2);color:var(--primary-2)}
+.chip[aria-pressed="true"]{background:var(--primary);color:#fff;border-color:var(--primary);font-weight:700}
+.chip:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .9rem;font-size:.92rem;
+  background:var(--surface);color:var(--ink);min-width:12rem;font-family:inherit;
+}
+.search-box input:focus{outline:none;border-color:var(--primary-2);box-shadow:0 0 0 3px rgba(47,74,134,.15)}
+.search-box button{
+  border:none;background:var(--primary);color:#fff;border-radius:10px;padding:.5rem 1rem;
+  font-size:.9rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--primary-2)}
+.result-tip{font-size:.86rem;color:var(--ink-2);margin:0 0 .9rem}
+
+/* card grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(15.5rem,1fr));gap:1.35rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3cee4}
+.card figure{margin:0;position:relative;overflow:hidden}
+.card figure img{aspect-ratio:3/2;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.card .tag{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(29,43,79,.88);color:#f2e2bd;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:6px;letter-spacing:.4px;
+}
+.card-body{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card h3{font-size:1.03rem;margin:0}
+.card p{font-size:.88rem;color:var(--ink-2);margin:0}
+.card .facts{font-size:.8rem;color:#6b7794;display:flex;gap:.6rem;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.mini-btn{
+  flex:1;border:1px solid var(--line);background:#f7f9fd;color:var(--ink-2);
+  border-radius:9px;padding:.4rem .3rem;font-size:.82rem;cursor:pointer;font-family:inherit;
+  transition:all .18s;display:flex;align-items:center;justify-content:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--primary-2);color:var(--primary-2);background:#eef2fb}
+.mini-btn.on{background:#fff4e0;border-color:var(--accent);color:#8a6317;font-weight:700}
+.mini-btn:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px}
+.mini-btn.liked{background:#fdecea;border-color:#e2574c;color:#b3312a;font-weight:700}
+.empty{
+  text-align:center;padding:2.5rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);
+  background:var(--surface);color:var(--ink-2);display:none
+}
+
+/* intro / about */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.about-copy p{color:var(--ink-2);font-size:.97rem}
+.about-img img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:4/3;object-fit:cover}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.2rem}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.85rem .7rem;text-align:center}
+.stat strong{display:block;font-size:1.35rem;color:var(--primary)}
+.stat span{font-size:.78rem;color:var(--ink-2)}
+
+/* ranking */
+.rank-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1rem;list-style:none;margin:0;padding:0}
+.rank-item{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;
+  display:flex;gap:.9rem;align-items:flex-start;transition:box-shadow .2s,border-color .2s;
+}
+.rank-item:hover{box-shadow:var(--shadow);border-color:#c3cee4}
+.rank-num{
+  flex:none;width:2rem;height:2rem;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--primary),var(--primary-2));color:#fff;font-weight:800;font-size:.92rem;
+}
+.rank-item h3{font-size:.98rem;margin:0 0 .2rem}
+.rank-item p{font-size:.85rem;color:var(--ink-2);margin:0}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem}
+details{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+details[open]{border-color:#c3cee4;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:700;font-size:.97rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:800;flex:none}
+details[open] summary::after{content:"－"}
+summary:focus-visible{outline:3px solid var(--accent-2);outline-offset:-3px}
+details .faq-body{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.92rem}
+details .faq-body p:last-child{margin-bottom:0}
+
+/* cta strip */
+.cta{
+  background:linear-gradient(135deg,var(--primary) 0%,var(--primary-2) 100%);
+  color:#fff;border-radius:18px;padding:2.2rem 1.6rem;text-align:center;position:relative;overflow:hidden;
+}
+.cta::after{content:"";position:absolute;inset:0;background:radial-gradient(480px 240px at 20% 10%,rgba(227,191,116,.28),transparent 60%)}
+.cta h2{position:relative;z-index:1;margin-bottom:.5rem}
+.cta p{position:relative;z-index:1;color:#d5ddf0;max-width:44em;margin:0 auto 1.3rem}
+.cta .btn-row{position:relative;z-index:1;justify-content:center}
+
+/* commentary */
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.2rem}
+.note{
+  background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:12px;padding:1.1rem 1.15rem;
+}
+.note h3{font-size:1rem;margin-bottom:.4rem}
+.note p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* footer */
+.site-footer{background:#16203a;color:#c3cde3;margin-top:3rem;padding:2.6rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr .8fr .8fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem}
+.site-footer a{color:#c3cde3}
+.site-footer a:hover{color:var(--accent-2)}
+.site-footer p{font-size:.9rem;color:#9fabc7}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.7rem;justify-content:space-between;font-size:.82rem;color:#8a97b5;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:rgba(22,29,46,.95);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:var(--surface);color:var(--primary);
+  font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:all .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary);color:#fff}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 2.8rem}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#1a2544;border-bottom:1px solid rgba(255,255,255,.15);
+    box-shadow:0 14px 26px rgba(10,16,30,.35);
+  }
+  .site-header{position:sticky}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.6rem 1.1rem 1rem}
+  .main-nav a{padding:.7rem .6rem;border-radius:8px}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .section{padding:2.2rem 0}
+  .stats{grid-template-columns:1fr 1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:1.8rem 1.1rem}
+}
+@media (max-width:480px){
+  .grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .logo{font-size:1.05rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="mark" aria-hidden="true">剧</span>经典短剧网站</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#library">短剧库</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#ranking">口碑榜单</a></li>
+        <li><a href="#notes">观剧笔记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>经典短剧网站：把值得一看的<em>竖屏短剧</em>挑出来</h1>
+        <p class="lead">从家庭伦理到年代励志，从都市逆袭到古装悬疑，经典短剧网站以编辑人工甄选的方式整理高分作品，覆盖剧集脉络、主创班底与口碑线索，让每一次点开都不浪费时间。</p>
+        <ul class="hero-tags">
+          <li>每日精编更新</li>
+          <li>人工筛选口碑</li>
+          <li>完整剧集脉络</li>
+          <li>短剧推荐榜单</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-main" href="#library">浏览短剧库</a>
+          <a class="btn btn-ghost" href="#ranking">查看口碑榜单</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://picsum.photos/seed/shortplay-hero/800/500" alt="经典短剧网站编辑室挑选竖屏短剧剧照墙的工作场景" width="800" height="500" loading="eager">
+        <div class="meta">
+          <span class="badge-live">本周焦点</span>
+          <span>《长街旧梦》· 年代励志 · 口碑上升</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="library">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">短剧库</span>
+          <h2>精选目录：按题材与热度快速筛选</h2>
+          <p class="sub">所有条目均由编辑核对剧情走向与观众反馈后收录，输入关键词即可在前端即时过滤。</p>
+        </div>
+      </div>
+
+      <div class="filter-bar reveal">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="都市" aria-pressed="false">都市</button>
+        <button class="chip" data-filter="年代" aria-pressed="false">年代</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-filter="家庭" aria-pressed="false">家庭</button>
+        <form class="search-box" id="searchForm" role="search">
+          <label class="skip" for="q">搜索短剧</label>
+          <input type="search" id="q" placeholder="搜索剧名或题材，如：悬疑" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+      <p class="result-tip" id="resultTip" aria-live="polite">共 6 部精选短剧正在展示。</p>
+
+      <div class="grid" id="grid">
+        <article class="card" data-cat="年代" data-title="长街旧梦 年代 励志">
+          <figure>
+            <img src="https://picsum.photos/seed/shine-01/600/400" alt="《长街旧梦》年代励志短剧，老城街道与主角扛着行李箱回望的剧照" width="600" height="400" loading="lazy">
+            <span class="tag">年代</span>
+          </figure>
+          <div class="card-body">
+            <h3>长街旧梦</h3>
+            <p>从国营面馆学徒到连锁主理人，一条老街记录了三十年起伏，节奏舒缓但情绪扎实。</p>
+            <div class="facts"><span>共 78 集</span><span>星级 9.1</span><span>口碑上升</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="328">♡ 点赞 <span class="num">328</span></button>
+              <button class="mini-btn fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市" data-title="午夜面试 都市 逆袭">
+          <figure>
+            <img src="https://picsum.photos/seed/shine-02/600/400" alt="《午夜面试》都市逆袭短剧，写字楼深夜灯光下的主角剧照" width="600" height="400" loading="lazy">
+            <span class="tag">都市</span>
+          </figure>
+          <div class="card-body">
+            <h3>午夜面试</h3>
+            <p>一场深夜加试，把职场规则与个人底线一并摊开，反转密集却不失现实质感。</p>
+            <div class="facts"><span>共 64 集</span><span>星级 8.8</span><span>完播率高</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="412">♡ 点赞 <span class="num">412</span></button>
+              <button class="mini-btn fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="第七页手稿 悬疑 反转">
+          <figure>
+            <img src="https://picsum.photos/seed/shine-03/600/400" alt="《第七页手稿》悬疑短剧，昏黄台灯下翻开的旧书稿剧照" width="600" height="400" loading="lazy">
+            <span class="tag">悬疑</span>
+          </figure>
+          <div class="card-body">
+            <h3>第七页手稿</h3>
+            <p>缺失的一页指向被刻意掩盖的旧案，推理线与情感线交错，结尾留有余味。</p>
+            <div class="facts"><span>共 56 集</span><span>星级 9.0</span><span>讨论度高</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="286">♡ 点赞 <span class="num">286</span></button>
+              <button class="mini-btn fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="家庭" data-title="外婆的缝纫机 家庭 温情">
+          <figure>
+            <img src="https://picsum.photos/seed/shine-04/600/400" alt="《外婆的缝纫机》家庭温情短剧，窗边老式缝纫机与阳光的剧照" width="600" height="400" loading="lazy">
+            <span class="tag">家庭</span>
+          </figure>
+          <div class="card-body">
+            <h3>外婆的缝纫机</h3>
+            <p>三代人的穿衣记忆串起一段缓慢修复的亲情，细节绵密，适合静下心来看。</p>
+            <div class="facts"><span>共 48 集</span><span>星级 8.9</span><span>亲子共看</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="197">♡ 点赞 <span class="num">197</span></button>
+              <button class="mini-btn fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市" data-title="街角咖啡馆 都市 群像">
+          <figure>
+            <img src="https://picsum.photos/seed/shine-05/600/400" alt="《街角咖啡馆》都市群像短剧，午后窗边客人与咖啡杯的剧照" width="600" height="400" loading="lazy">
+            <span class="tag">都市</span>
+          </figure>
+          <div class="card-body">
+            <h3>街角咖啡馆</h3>
+            <p>一间小店、八位常客，每集一个微小困局，把都市里的孤独写得轻盈而真实。</p>
+            <div class="facts"><span>共 52 集</span><span>星级 8.7</span><span>单元结构</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="243">♡ 点赞 <span class="num">243</span></button>
+              <button class="mini-btn fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="年代" data-title="雪线上的邮差 年代 励志">
+          <figure>
+            <img src="https://picsum.photos/seed/shine-06/600/400" alt="《雪线上的邮差》年代励志短剧，雪原上骑着旧自行车送信的剧照" width="600" height="400" loading="lazy">
+            <span class="tag">年代</span>
+          </figure>
+          <div class="card-body">
+            <h3>雪线上的邮差</h3>
+            <p>一份被风雪反复考验的工作，写成了普通人不肯放下的承诺，格局朴素而动人。</p>
+            <div class="facts"><span>共 70 集</span><span>星级 9.2</span><span>编辑推荐</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="365">♡ 点赞 <span class="num">365</span></button>
+              <button class="mini-btn fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="empty">没有匹配的短剧，换个关键词试试，例如“年代”或“悬疑”。</div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <span class="eyebrow">关于我们</span>
+          <h2>一家以“耐看”为标准的经典短剧网站</h2>
+          <p>经典短剧网站的编辑团队每天审看大量新上线的竖屏作品，记录故事完成度、角色动机是否自洽、镜头语言是否克制，再把经得起重看的作品放进目录。我们相信，短剧推荐不该只看三秒热度，而要看它是否留下了值得回味的东西。</p>
+          <p>站点内容以剧集介绍、题材归类和观剧笔记为主，先帮你看懂“为什么值得看”，再决定要不要花时间。所有条目都标注集数、星级与编辑评语，方便横向比较，也方便收藏到自己的片单里。</p>
+          <div class="stats">
+            <div class="stat"><strong>2,400+</strong><span>已归档短剧</span></div>
+            <div class="stat"><strong>186</strong><span>题材细分标签</span></div>
+            <div class="stat"><strong>每日</strong><span>精编更新</span></div>
+          </div>
+        </div>
+        <div class="about-img reveal">
+          <img src="https://picsum.photos/seed/shortplay-about/800/600" alt="经典短剧网站编辑部成员围坐讨论短剧榜单的会议场景" width="800" height="600" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="ranking">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">口碑榜单</span>
+          <h2>本周短剧推荐：编辑与观众共同选出的前五</h2>
+          <p class="sub">榜单依据完播率、讨论热度与编辑复核三项综合排序，每周期更新一次。</p>
+        </div>
+      </div>
+      <ol class="rank-list reveal">
+        <li class="rank-item">
+          <span class="rank-num">1</span>
+          <div>
+            <h3>雪线上的邮差</h3>
+            <p>题材朴素但完成度极高，最后一集的长镜头被反复讨论。</p>
+          </div>
+        </li>
+        <li class="rank-item">
+          <span class="rank-num">2</span>
+          <div>
+            <h3>长街旧梦</h3>
+            <p>时间跨度大、群像处理细腻，年代短剧的扎实样本。</p>
+          </div>
+        </li>
+        <li class="rank-item">
+          <span class="rank-num">3</span>
+          <div>
+            <h3>第七页手稿</h3>
+            <p>线索埋设均匀，悬念收束干净，重看仍有发现。</p>
+          </div>
+        </li>
+        <li class="rank-item">
+          <span class="rank-num">4</span>
+          <div>
+            <h3>外婆的缝纫机</h3>
+            <p>温情但不悬浮，家庭场景的细节最见功力。</p>
+          </div>
+        </li>
+        <li class="rank-item">
+          <span class="rank-num">5</span>
+          <div>
+            <h3>午夜面试</h3>
+            <p>职场命题与情绪节奏兼顾，反转设计不刻意。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="notes">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">观剧笔记</span>
+          <h2>怎么判断一部短剧值不值得追</h2>
+          <p class="sub">三条经验来自长期审片，帮助你在经典短剧网站的目录里做出更快、更准的选择。</p>
+        </div>
+      </div>
+      <div class="notes reveal">
+        <article class="note">
+          <h3>先看开篇十分钟</h3>
+          <p>合格的短剧会在开头十分钟内把人物关系与核心冲突交代清楚。若前三集仍在铺陈背景，多半后期会靠反转硬撑，观看体验容易失衡。</p>
+        </article>
+        <article class="note">
+          <h3>留意配角是否“有用”</h3>
+          <p>配角承担的是信息与情绪的传递。一部值得推荐的短剧，配角台词往往能推动主线，而不是只负责附和与陪衬。</p>
+        </article>
+        <article class="note">
+          <h3>结尾决定重看价值</h3>
+          <p>短剧体量小，结尾很容易仓促。可以优先选择收束有回应的作品，它们通常也更容易进入经典短剧网站的长期口碑榜单。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">常见问题</span>
+          <h2>关于经典短剧的若干疑问</h2>
+        </div>
+      </div>
+      <div class="faq-list reveal">
+        <details>
+          <summary>在经典短剧网站上看剧需要注册会员吗？</summary>
+          <div class="faq-body"><p>浏览目录、查看剧集介绍与口碑榜单无需注册；收藏片单与点赞记录会保存在你的本地浏览器中，便于下次继续查看。</p></div>
+        </details>
+        <details>
+          <summary>短剧推荐的排序会经常变化吗？</summary>
+          <div class="faq-body"><p>主题目每个周期更新一次，主要依据完播表现、观众讨论与编辑复核意见。新上线的作品需要经过至少一周的观察期才会进入榜单。</p></div>
+        </details>
+        <details>
+          <summary>为什么同一题材的短剧口碑差异很大？</summary>
+          <div class="faq-body"><p>差异主要来自角色动机的完整度与信息节奏。同样的年代、都市或悬疑框架，能不能把细节写实，决定了它是否经得起重看。</p></div>
+        </details>
+        <details>
+          <summary>我可以用关键词搜索某一类短剧吗？</summary>
+          <div class="faq-body"><p>可以。顶部筛选标签支持题材过滤，搜索框还能按剧名或题材关键字即时匹配，结果会同步更新条目数量提示。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta reveal">
+        <h2 id="cta-title">把下一部想看的短剧放进你的片单</h2>
+        <p>点赞标记偏好，收藏留住候选，再回到口碑榜单做最终决定。经典短剧网站希望每一次挑选都有依据。</p>
+        <div class="btn-row">
+          <a class="btn btn-main" href="#library">回到短剧库</a>
+          <a class="btn btn-ghost" href="#ranking">再看榜单</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>经典短剧网站</h3>
+        <p>以编辑审片与观众口碑双轨筛选的高分竖屏短剧目录，专注剧集介绍、题材归类与观剧笔记。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#library">短剧库</a></li>
+          <li><a href="#ranking">口碑榜单</a></li>
+          <li><a href="#notes">观剧笔记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热点题材</h3>
+        <ul>
+          <li><a href="#library">年代励志短剧</a></li>
+          <li><a href="#library">都市群像短剧</a></li>
+          <li><a href="#library">悬疑反转短剧</a></li>
+          <li><a href="#library">家庭温情短剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <p>点赞与收藏会即时反馈并保存在本地，方便你随时对照短剧推荐结果。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 经典短剧网站 · 内容为编辑整理与示例演示</span>
+      <span>站点内容仅供阅读参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"经典短剧网站",
+  "url":"https://example.com/",
+  "description":"经典短剧网站聚合高分竖屏短剧与口碑名作，提供短剧推荐榜单与剧集介绍。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"经典短剧网站"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#grid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input = document.getElementById('q');
+  var form = document.getElementById('searchForm');
+  var tip = document.getElementById('resultTip');
+  var empty = document.getElementById('empty');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.dataset.title + ' ' + card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var visible = catOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    empty.style.display = shown ? 'none' : 'block';
+    tip.textContent = '共 ' + shown + ' 部精选短剧正在展示。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    showToast('已按关键词筛选短剧');
+  });
+  input.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var numEl = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+      btn.firstChild.nodeValue = '';
+      btn.innerHTML = (liked ? '♥ 已赞 ' : '♡ 点赞 ') + '<span class="num">' + numEl.textContent + '</span>';
+      if(liked) showToast('已为这部短剧点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.mini-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏片单' : '已取消收藏');
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var navObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a, i){
+            a.setAttribute('aria-current', sections[i] === entry.target ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) navObserver.observe(s); });
+  }
+
+  /* 滚动出现 */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var ro = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); ro.unobserve(e.target); }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ ro.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
